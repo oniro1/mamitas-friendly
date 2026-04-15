@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mamitas Bar — Lugano</title>
+  <meta name="description" content="Mamitas Bar, il posto giusto per una birra fresca, un buon cocktail e tanta buona compagnia a Lugano." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <a href="#home" class="nav__logo">
+      <span class="logo__m">M</span>amitas
+    </a>
+    <ul class="nav__links">
+      <li><a href="#chi-siamo">Chi Siamo</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#eventi">Eventi</a></li>
+      <li><a href="#contatti">Contatti</a></li>
+    </ul>
+    <a href="#contatti" class="btn btn--outline nav__cta">Prenota un tavolo</a>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#chi-siamo" onclick="closeMenu()">Chi Siamo</a></li>
+      <li><a href="#menu" onclick="closeMenu()">Menu</a></li>
+      <li><a href="#eventi" onclick="closeMenu()">Eventi</a></li>
+      <li><a href="#contatti" onclick="closeMenu()">Contatti</a></li>
+    </ul>
+    <a href="#contatti" class="btn btn--primary" onclick="closeMenu()">Prenota un tavolo</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__shapes">
+      <div class="shape shape--1"></div>
+      <div class="shape shape--2"></div>
+      <div class="shape shape--3"></div>
+    </div>
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <div class="hero__badge">Aperto dal 2018 · Lugano</div>
+        <h1>Il posto<br />dove stai <em>bene</em></h1>
+        <p>Cocktail buoni, musica giusta, gente vera. Mamitas è il tuo angolo di Lugano dove rilassarsi e divertirsi senza pensieri.</p>
+        <div class="hero__btns">
+          <a href="#menu" class="btn btn--primary">Vedi il menu</a>
+          <a href="#eventi" class="btn btn--outline">Serate &amp; eventi</a>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__card">
+          <div class="hero__card-icon">🍹</div>
+          <p class="hero__card-label">Cocktail del giorno</p>
+          <p class="hero__card-name">Lago d'Oro</p>
+          <p class="hero__card-price">CHF 16</p>
+        </div>
+        <div class="hero__card hero__card--sm">
+          <div class="hero__card-icon">🎵</div>
+          <p class="hero__card-label">Stasera</p>
+          <p class="hero__card-name">Live Jazz</p>
+        </div>
+        <div class="hero__card hero__card--sm hero__card--right">
+          <div class="hero__card-icon">📍</div>
+          <p class="hero__card-label">Siamo qui</p>
+          <p class="hero__card-name">Via Nassa 14</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero__wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z"/></svg>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="highlights">
+    <div class="container highlights__grid">
+      <div class="highlight">
+        <span class="highlight__icon">🍸</span>
+        <h3>40+ Cocktail</h3>
+        <p>Classici e signature, bilanciati con cura dai nostri bartender</p>
+      </div>
+      <div class="highlight">
+        <span class="highlight__icon">🎶</span>
+        <h3>Musica dal vivo</h3>
+        <p>Jazz, acustico e DJ set. Ogni settimana qualcosa di diverso</p>
+      </div>
+      <div class="highlight">
+        <span class="highlight__icon">🌅</span>
+        <h3>Vista sul lago</h3>
+        <p>Terrazza aperta con vista sul Lago di Lugano. Il tramonto perfetto</p>
+      </div>
+      <div class="highlight">
+        <span class="highlight__icon">🧀</span>
+        <h3>Stuzzichini &amp; tapas</h3>
+        <p>Prodotti locali e ricette artigianali per accompagnare ogni drink</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHI SIAMO -->
+  <section class="about section" id="chi-siamo">
+    <div class="container about__grid">
+      <div class="about__visual">
+        <div class="about__blob">
+          <div class="blob__inner">
+            <span class="blob__year">2018</span>
+            <span class="blob__label">fondato a Lugano</span>
+          </div>
+        </div>
+        <div class="about__quote">
+          <p>"La vita è troppo corta per bere male — e per stare con gente noiosa."</p>
+        </div>
+      </div>
+      <div class="about__text">
+        <span class="tag">La nostra storia</span>
+        <h2>Nati per fare<br />sentire a <em>casa</em></h2>
+        <p>Mamitas è nato da una semplice idea: creare un posto dove si sta bene. Un bar vero, senza pretese inutili — con buoni drink, musica bella e un personale che ti accoglie come un amico.</p>
+        <p>Dal 2018 siamo nel cuore di Lugano, a due passi dal lago. Siamo diventati il punto di ritrovo di chi ama godersi la serata senza fretta, tra un aperitivo e una chiacchiera.</p>
+        <div class="about__chips">
+          <span class="chip">Ambiente friendly</span>
+          <span class="chip">Pet friendly</span>
+          <span class="chip">Terrazza sul lago</span>
+          <span class="chip">Pagamenti digitali</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section__head">
+        <span class="tag">Cosa offriamo</span>
+        <h2>Il nostro <em>menu</em></h2>
+        <p>Dai cocktail signature agli snack golosi — tutto fatto con ingredienti freschi e tanta passione.</p>
+      </div>
+
+      <div class="menu__tabs" role="tablist">
+        <button class="tab active" onclick="switchTab('cocktails', this)" role="tab">Cocktail</button>
+        <button class="tab" onclick="switchTab('birre', this)" role="tab">Birre &amp; Vini</button>
+        <button class="tab" onclick="switchTab('food', this)" role="tab">Food</button>
+      </div>
+
+      <div class="menu__panel" id="cocktails">
+        <div class="menu__grid">
+          <div class="menu__card">
+            <div class="menu__card-top">
+              <span class="menu__emoji">🌅</span>
+              <span class="menu__price">CHF 18</span>
+            </div>
+            <h4>Lago d'Oro</h4>
+            <p>Tequila reposado, passion fruit, mango, lime, sale affumicato</p>
+            <span class="menu__tag">Best seller</span>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-top">
+              <span class="menu__emoji">🌿</span>
+              <span class="menu__price">CHF 17</span>
+            </div>
+            <h4>Lugano Negroni</h4>
+            <p>Gin artigianale, Campari, vermouth rosso, scorza d'arancio bruciata</p>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-top">
+              <span class="menu__emoji">🌸</span>
+              <span class="menu__price">CHF 16</span>
+            </div>
+            <h4>Rosa delle Alpi</h4>
+            <p>Vodka premium, sciroppo di rosa canina, tonica, petali essiccati</p>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-top">
+              <span class="menu__emoji">🔥</span>
+              <span class="menu__price">CHF 19</span>
+            </div>
+            <h4>Mezcal Misterio</h4>
+            <p>Mezcal, cioccolato fondente, espresso, fumo di mela</p>
+            <span class="menu__tag menu__tag--spicy">Per i coraggiosi</span>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-top">
+              <span class="menu__emoji">🍊</span>
+              <span class="menu__price">CHF 14</span>
+            </div>
+            <h4>Spritz Mamitas</h4>
+            <p>La nostra versione del classico aperitivo — un po' più speciale</p>
+            <span class="menu__tag">Classico</span>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-top">
+              <span class="menu__emoji">🌊</span>
+              <span class="menu__price">CHF 16</span>
+            </div>
+            <h4>Paloma Dorata</h4>
+            <p>Tequila blanco, pompelmo rosa, miele, soda, sale marino</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__panel hidden" id="birre">
+        <div class="menu__grid">
+          <div class="menu__card">
+            <div class="menu__card-top">
+              <span class="menu__emoji">🍺</span>
+              <span class="menu__price">CHF 7</span>
+            </div>
+            <h4>Birra del mese</h4>
+            <p>Selezione artigianale locale — chiedi al bancone di cosa si tratta oggi!</p>
+            <span class="menu__tag">Rotante</span>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-top">
+              <span class="menu__emoji">🥂</span>
+              <span class="menu__price">CHF 12</span>
+            </div>
+            <h4>Merlot del Ticino DOC</h4>
+            <p>Vigneti ticinesi di alta quota, fruttato e morbido — orgoglio locale</p>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-top">
+              <span class="menu__emoji">🍾</span>
+              <span class="menu__price">CHF 24</span>
+            </div>
+            <h4>Champagne Veuve Clicquot</h4>
+            <p>Per quando c'è qualcosa da festeggiare. Brut Yellow Label.</p>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-top">
+              <span class="menu__emoji">🌾</span>
+              <span class="menu__price">CHF 8</span>
+            </div>
+            <h4>Lager Fresca</h4>
+            <p>Birra chiara alla spina, fresca e leggera — perfetta per la terrazza</p>
+            <span class="menu__tag">Best seller</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__panel hidden" id="food">
+        <div class="menu__grid">
+          <div class="menu__card">
+            <div class="menu__card-top">
+              <span class="menu__emoji">🧀</span>
+              <span class="menu__price">CHF 22</span>
+            </div>
+            <h4>Tagliere Ticinese</h4>
+            <p>Salumi e formaggi locali, miele di castagno, pane artigianale</p>
+            <span class="menu__tag">Per condividere</span>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-top">
+              <span class="menu__emoji">🍞</span>
+              <span class="menu__price">CHF 14</span>
+            </div>
+            <h4>Bruschette al Tartufo</h4>
+            <p>Pane tostato, burrata fresca, tartufo nero, olio extravergine</p>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-top">
+              <span class="menu__emoji">🫒</span>
+              <span class="menu__price">CHF 8</span>
+            </div>
+            <h4>Olive Marinate</h4>
+            <p>Mix di olive in olio aromatizzato con arancio e rosmarino</p>
+          </div>
+          <div class="menu__card">
+            <div class="menu__card-top">
+              <span class="menu__emoji">🥗</span>
+              <span class="menu__price">CHF 16</span>
+            </div>
+            <h4>Burrata &amp; Datterini</h4>
+            <p>Burrata pugliese, pomodorini freschi, pesto di basilico</p>
+            <span class="menu__tag">Fresco</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTI -->
+  <section class="eventi section" id="eventi">
+    <div class="container">
+      <div class="section__head section__head--light">
+        <span class="tag tag--light">Serate &amp; eventi</span>
+        <h2>Cosa succede<br />da <em>Mamitas</em></h2>
+        <p>Ogni settimana c'è sempre qualcosa in programma. Vieni a trovarci!</p>
+      </div>
+      <div class="eventi__grid">
+        <div class="evento__card">
+          <div class="evento__day">GIO</div>
+          <div class="evento__body">
+            <h3>Jazz Night</h3>
+            <p>Quartetto jazz dal vivo ogni giovedì dalle 20:00. Buona musica, ottimi drink.</p>
+            <span class="evento__time">20:00 — 23:30</span>
+          </div>
+          <span class="evento__emoji">🎷</span>
+        </div>
+        <div class="evento__card evento__card--featured">
+          <div class="evento__day">VEN</div>
+          <div class="evento__body">
+            <h3>Aperitivo con DJ</h3>
+            <p>Venerdì sera si accende la musica. DJ set, buffet di stuzzichini e atmosfera top.</p>
+            <span class="evento__time">18:00 — 01:00</span>
+          </div>
+          <span class="evento__emoji">🎧</span>
+          <span class="evento__badge">Popolare</span>
+        </div>
+        <div class="evento__card">
+          <div class="evento__day">SAB</div>
+          <div class="evento__body">
+            <h3>Degustazione guidata</h3>
+            <p>Scopri il mondo dei whisky o dei rum con il nostro bartender esperto.</p>
+            <span class="evento__time">19:00 — 21:00</span>
+          </div>
+          <span class="evento__emoji">🥃</span>
+        </div>
+        <div class="evento__card">
+          <div class="evento__day">DOM</div>
+          <div class="evento__body">
+            <h3>Brunch sul lago</h3>
+            <p>Domenica relax in terrazza. Brunch, Bloody Mary e nessuna fretta.</p>
+            <span class="evento__time">11:00 — 15:00</span>
+          </div>
+          <span class="evento__emoji">☀️</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container newsletter__inner">
+      <div class="newsletter__text">
+        <h3>Non perderti niente 🎉</h3>
+        <p>Iscriviti e ricevi le news sugli eventi, le promozioni e le novità di Mamitas.</p>
+      </div>
+      <form class="newsletter__form" onsubmit="subscribe(event)">
+        <input type="email" placeholder="La tua email..." required />
+        <button type="submit" class="btn btn--primary">Iscriviti</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTATTI -->
+  <section class="contatti section" id="contatti">
+    <div class="container">
+      <div class="section__head">
+        <span class="tag">Trovaci</span>
+        <h2>Siamo a <em>Lugano</em></h2>
+      </div>
+      <div class="contatti__grid">
+        <div class="contatti__cards">
+          <div class="info__card">
+            <span class="info__icon">📍</span>
+            <div>
+              <h4>Indirizzo</h4>
+              <p>Via Nassa 14<br />6900 Lugano, Svizzera</p>
+            </div>
+          </div>
+          <div class="info__card">
+            <span class="info__icon">🕐</span>
+            <div>
+              <h4>Orari</h4>
+              <p>Lun–Mer: 17:00 – 01:00<br />
+              Gio–Ven: 17:00 – 02:00<br />
+              Sab: 15:00 – 02:00<br />
+              Dom: 15:00 – 24:00</p>
+            </div>
+          </div>
+          <div class="info__card">
+            <span class="info__icon">📞</span>
+            <div>
+              <h4>Contatti</h4>
+              <p>+41 91 000 00 00<br />info@mamitasbar.ch</p>
+            </div>
+          </div>
+          <div class="info__card">
+            <span class="info__icon">📱</span>
+            <div>
+              <h4>Seguici</h4>
+              <div class="social__row">
+                <a href="#" class="social__pill">Instagram</a>
+                <a href="#" class="social__pill">Facebook</a>
+                <a href="#" class="social__pill">TikTok</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contatti__map">
+          <div class="map__inner">
+            <span class="map__pin">📍</span>
+            <p>Mamitas Bar</p>
+            <span>Via Nassa 14 · Lugano</span>
+            <a href="#" class="btn btn--outline map__btn">Apri in Maps</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="footer__logo">Mamitas Bar</span>
+          <p>Il tuo posto a Lugano dal 2018.</p>
+        </div>
+        <nav class="footer__nav">
+          <a href="#chi-siamo">Chi siamo</a>
+          <a href="#menu">Menu</a>
+          <a href="#eventi">Eventi</a>
+          <a href="#contatti">Contatti</a>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 Mamitas Bar — Via Nassa 14, 6900 Lugano</p>
+        <p>
+          <a href="#">Privacy</a> &middot;
+          <a href="#">Cookie</a> &middot;
+          Bevi responsabilmente. Vietato ai minori di 18 anni.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
